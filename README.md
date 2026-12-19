@@ -6,7 +6,7 @@ I'm the student crafting simple, affordable software for small businesses and st
 
 ## What I'm building
 
-**NexylCraft** helps small-to-mid-sized businesses move beyond notebooks and manual work with:
+I help small-to-mid-sized businesses move beyond notebooks and manual work with:
 
 - 🌐 Websites and landing pages
 - 🛠️ Small business tools and web apps
