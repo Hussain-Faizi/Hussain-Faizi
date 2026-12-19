@@ -2,7 +2,7 @@
 
 Second-year Software Engineering student from Pakistan, building in public.
 
-I'm the student founder behind **NexylCraft** — crafting simple, affordable software for small businesses and startups in Pakistan.
+I'm the student crafting simple, affordable software for small businesses and startups in Pakistan.
 
 ## What I'm building
 
@@ -30,7 +30,6 @@ Honest about where I am: these are basic, practical services, built carefully an
 
 ## Find me
 
-- 📸 Instagram: [@nexylcraft](https://www.instagram.com/nexylcraft/)
 - 💻 GitHub: [Hussain-Faizi](https://github.com/Hussain-Faizi)
 
 > Simple software, built honestly, for the businesses that need it most.
