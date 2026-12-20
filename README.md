@@ -20,6 +20,7 @@ Honest about where I am: these are basic, practical services, built carefully an
 
 - 🎓 **[Student Management System](https://github.com/Hussain-Faizi/student-management-system)** — full-stack web app (React, Node.js + Express, SQLite) with admin dashboard, CRUD, search and filtering.
 - 🎬 **[Story to Cartoon Video Generator](https://github.com/Hussain-Faizi/story-to-cartoon-video-generator)** — Python AI automation pipeline that turns a story idea into a cartoon video with AI scenes, TTS narration, animation and subtitles.
+- 🐘 **[Story to Cartoon Lesson Video Generator](https://github.com/Hussain-Faizi/story-to-cartoon-lesson-video-generator)** — Urdu and English cartoon lesson videos with talking characters, Urdu voice and right-to-left subtitles, built in Python.
 
 ## What I'm learning
 
