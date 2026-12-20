@@ -16,6 +16,11 @@ I help small-to-mid-sized businesses move beyond notebooks and manual work with:
 
 Honest about where I am: these are basic, practical services, built carefully and priced for small businesses — not enterprise software.
 
+## Projects
+
+- 🎓 **[Student Management System](https://github.com/Hussain-Faizi/student-management-system)** — full-stack web app (React, Node.js + Express, SQLite) with admin dashboard, CRUD, search and filtering.
+- 🎬 **[Story to Cartoon Video Generator](https://github.com/Hussain-Faizi/story-to-cartoon-video-generator)** — Python AI automation pipeline that turns a story idea into a cartoon video with AI scenes, TTS narration, animation and subtitles.
+
 ## What I'm learning
 
 - AI and automation (including n8n workflows)
